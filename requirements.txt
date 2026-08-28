@@ -1,0 +1,39 @@
+﻿# requirements.txt
+# Facet Scoring Pipeline – pinned dependencies
+# Tested on Python 3.10 / 3.11
+
+# ── Core ML / NLP ────────────────────────────────────────────────
+sentence-transformers==3.3.1
+transformers==4.47.1
+torch==2.5.1
+tokenizers==0.21.0
+accelerate==1.2.1
+safetensors==0.4.5
+
+# ── Numerical / retrieval ─────────────────────────────────────────
+numpy==1.26.4
+scipy==1.13.1
+# Uncomment for FAISS support (5,000+ facet scaling):
+# faiss-cpu==1.9.0
+
+# ── Data handling ─────────────────────────────────────────────────
+pandas==2.2.3
+
+# ── Utilities ─────────────────────────────────────────────────────
+tqdm==4.67.1
+filelock==3.16.1
+huggingface-hub==0.27.0
+packaging==24.2
+regex==2024.11.6
+requests==2.32.3
+
+# ── Optional: ONNX runtime for faster CPU inference ───────────────
+# optimum==1.24.0
+# onnxruntime==1.20.1
+
+# ── Dev / testing (not required for runtime) ─────────────────────
+# pytest==8.3.4
+# pytest-cov==6.0.0
+
+# ── Extra UI (Optional) ─────────────────────────────────────────
+streamlit==1.41.1
